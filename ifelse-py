@@ -1,0 +1,6 @@
+a='lokesh'
+b='lokesh'
+if a == b:
+    print("String are same")
+elif a != b:
+    print("string are different")

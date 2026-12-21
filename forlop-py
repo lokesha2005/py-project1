@@ -1,0 +1,19 @@
+# l=[10,20,30,40,50,60]
+# no_item = int(input("Enter no item:"))
+# total=0
+# for i in range(no_item):
+#     price_get=int(input("Enter the index:"))
+#     quatity = int(input("Enter quatity"))
+#     cost=l[price_get]*quatity
+#     print(cost)
+#     total=total+cost
+#     print("Total amount",total)
+s=[12,23,34,45,55,57,9]
+print(s)
+# add the value of end of the list using append
+s.append("Time")
+s.append(6)
+print(s)
+# remove the value of give index no using pop 
+s.pop(3)
+print(s)           
